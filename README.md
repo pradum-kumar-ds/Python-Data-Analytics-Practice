@@ -1,2 +1,2 @@
-# python-data-analytics-practice
+# Python-data-analytics-practice
 Real-world Data Analytics and statistical problem-solving prectice in python
