@@ -1,4 +1,4 @@
-# Python-data-analytics-practice
+# Python-data-analytics-practice 
 # Solving Real-World Business Problems with Python
 
 This repository is an evolving collection of practical data analytics scripts written in Python to solve real-world business, marketing, and product problems. Instead of generic syntax exercises, every script follows a **business-first mindset**, applying statistical metrics, conditional decision logic, and data filtering to deliver actionable insights in clean PEP 8 (`snake_case`) code.
